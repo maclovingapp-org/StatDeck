@@ -1,0 +1,63 @@
+{
+    "@context": ["https://geojson.org/geojson-ld/geojson-context.jsonld", {"@version": "1.1"}],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.test-minor.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.test-minor.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.test-minor.001.1",
+                "areaDesc": "Coastal Horry; Coastal Georgetown",
+                "sent": "2026-09-27T00:16:00-04:00",
+                "effective": "2026-09-27T00:16:00-04:00",
+                "onset": "2026-09-27T06:00:00-04:00",
+                "expires": "2026-09-27T11:00:00-04:00",
+                "ends": null,
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Minor",
+                "certainty": "Likely",
+                "urgency": "Expected",
+                "event": "Coastal Flood Advisory",
+                "senderName": "NWS Wilmington NC",
+                "headline": "Coastal Flood Advisory issued September 27 at 12:16AM EDT until September 27 at 11:00AM EDT by NWS Wilmington NC"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.test-severe.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "id": "urn:oid:2.49.0.1.840.0.test-severe.001.1",
+                "areaDesc": "Riley, KS; Pottawatomie, KS",
+                "effective": "2026-09-27T14:05:00-05:00",
+                "onset": "2026-09-27T14:05:00.000-05:00",
+                "expires": "2026-09-27T14:45:00-05:00",
+                "ends": "2026-09-27T14:45:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "severity": "Severe",
+                "event": "Severe Thunderstorm Warning",
+                "headline": "Severe Thunderstorm Warning issued September 27 at 2:05PM CDT until September 27 at 2:45PM CDT by NWS Topeka KS"
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.test-exercise.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "id": "urn:oid:2.49.0.1.840.0.test-exercise.001.1",
+                "status": "Test",
+                "messageType": "Alert",
+                "severity": "Extreme",
+                "event": "Test Message"
+            }
+        }
+    ],
+    "title": "Current watches, warnings, and advisories (hand-made fixture)",
+    "updated": "2026-09-27T19:10:00+00:00"
+}

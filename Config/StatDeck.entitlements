@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- StatDeck is distributed directly and is not sandboxed: reading SMC, IOReport,
+	     IORegistry sensors and per-process resource usage is not possible inside the App
+	     Sandbox. The hardened runtime is on; only the entitlements below are requested,
+	     each backing an opt-in feature. -->
+	<key>com.apple.security.personal-information.location</key>
+	<true/>
+	<key>com.apple.security.personal-information.calendars</key>
+	<true/>
+	<key>com.apple.security.device.bluetooth</key>
+	<true/>
+</dict>
+</plist>

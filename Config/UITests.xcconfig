@@ -1,0 +1,12 @@
+// UI-test runner. Signed with the same local identity as the app when one is configured,
+// so macOS remembers its automation approval between builds.
+PRODUCT_BUNDLE_IDENTIFIER = com.macloving.statdeck.uitests
+TEST_TARGET_NAME = StatDeck
+SWIFT_VERSION = 6.0
+GENERATE_INFOPLIST_FILE = YES
+MACOSX_DEPLOYMENT_TARGET = 26.0
+CODE_SIGN_IDENTITY = -
+CODE_SIGN_STYLE = Manual
+DEVELOPMENT_TEAM =
+
+#include? "Signing.local.xcconfig"

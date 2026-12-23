@@ -1,0 +1,7 @@
+// Copy to Signing.local.xcconfig and fill in your team to sign StatDeck with your own
+// certificate. A stable signature keeps macOS permission grants (Calendars, Location, and
+// the UI-test runner's automation approval) across rebuilds. Without this file, builds
+// are signed ad hoc.
+CODE_SIGN_IDENTITY = Apple Development
+CODE_SIGN_STYLE = Manual
+DEVELOPMENT_TEAM =

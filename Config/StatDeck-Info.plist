@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>StatDeck</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>StatDeck</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>CFBundleIconName</key>
+	<string>AppIcon</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.utilities</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>$(MACOSX_DEPLOYMENT_TARGET)</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>© 2026 Macloving, a Space Cherries LLC product. All rights reserved.</string>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>NSSupportsAutomaticTermination</key>
+	<false/>
+	<key>NSSupportsSuddenTermination</key>
+	<false/>
+	<key>NSLocationUsageDescription</key>
+	<string>StatDeck uses your location only if you turn on weather for your current location, or ask to show your Wi-Fi network name. Coordinates are sent only to the weather provider you enabled.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>StatDeck uses your location only if you turn on weather for your current location, or ask to show your Wi-Fi network name. Coordinates are sent only to the weather provider you enabled.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>StatDeck shows your upcoming events in the Time menu. It only reads events and never creates, changes or deletes them. Nothing leaves your Mac.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>StatDeck reads battery levels of your AirPods and other Bluetooth accessories when you turn on accessory battery monitoring. Nothing leaves your Mac.</string>
+	<!-- Sparkle 2 through MaclovingKit, which sets the macloving.app feed. Public half of the
+	     key in the keychain account "statdeck"; release.sh signs with the private half. -->
+	<key>SUPublicEDKey</key>
+	<string>JYh3ImUI5fXXRfcMkluodc/Ekc6xMSYKEGnHbiLGBYE=</string>
+</dict>
+</plist>

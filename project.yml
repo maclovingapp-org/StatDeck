@@ -1,0 +1,77 @@
+name: StatDeck
+options:
+  bundleIdPrefix: com.macloving
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+packages:
+  StatDeckCore:
+    path: Packages/StatDeckCore
+  MaclovingKit:
+    url: https://github.com/maclovingapp-org/macloving-kit
+    from: 1.0.0
+targets:
+  StatDeck:
+    type: application
+    platform: macOS
+    configFiles:
+      Debug: Config/StatDeck.xcconfig
+      Release: Config/StatDeck.xcconfig
+    sources:
+      - path: StatDeck
+      - path: CHANGELOG.md
+        buildPhase: resources
+    dependencies:
+      - package: StatDeckCore
+        product: StatDeckCore
+      - package: MaclovingKit
+        product: MaclovingKit
+      - package: MaclovingKit
+        product: MaclovingOnboarding
+      - sdk: IOBluetooth.framework
+      - sdk: Carbon.framework
+      - sdk: EventKit.framework
+      - sdk: CoreLocation.framework
+      - sdk: CoreBluetooth.framework
+      - sdk: ServiceManagement.framework
+      - sdk: UserNotifications.framework
+    postBuildScripts:
+      - name: Thin Frameworks to arm64
+        script: '"$SRCROOT/scripts/thin_frameworks.sh"'
+        basedOnDependencyAnalysis: false
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: NO
+        # The thinning phase rewrites the embedded frameworks in place.
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+  StatDeckUITests:
+    type: bundle.ui-testing
+    platform: macOS
+    configFiles:
+      Debug: Config/UITests.xcconfig
+      Release: Config/UITests.xcconfig
+    sources:
+      - path: Tests/StatDeckUITests
+    dependencies:
+      - target: StatDeck
+schemes:
+  StatDeck:
+    build:
+      targets:
+        StatDeck: all
+        StatDeckUITests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - StatDeckUITests
+        - package: StatDeckCore/StatDeckCoreTests
+    profile:
+      config: Release
+    archive:
+      config: Release

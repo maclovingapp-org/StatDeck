@@ -1,0 +1,3212 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "" : {
+
+    },
+    " " : {
+
+    },
+    "%@ (%@)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ (%2$@)"
+          }
+        }
+      }
+    },
+    "%@ (max)" : {
+
+    },
+    "%@ / %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ / %2$@"
+          }
+        }
+      }
+    },
+    "%@ and its helpers: %lld processes" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ and its helpers: %2$lld processes"
+          }
+        }
+      }
+    },
+    "%@ average across %lld cores" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ average across %2$lld cores"
+          }
+        }
+      }
+    },
+    "%@ busy" : {
+
+    },
+    "%@ busy across %lld cores" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ busy across %2$lld cores"
+          }
+        }
+      }
+    },
+    "%@ cores" : {
+
+    },
+    "%@ days" : {
+
+    },
+    "%@ ejected" : {
+
+    },
+    "%@ free" : {
+
+    },
+    "%@ free of %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ free of %2$@."
+          }
+        }
+      }
+    },
+    "%@ free on the startup disk" : {
+
+    },
+    "%@ instrument" : {
+
+    },
+    "%@ is %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ is %2$@"
+          }
+        }
+      }
+    },
+    "%@ is nearly full" : {
+
+    },
+    "%@ is not being collected right now, so this rule can't fire until it's turned on." : {
+
+    },
+    "%@ loss" : {
+
+    },
+    "%@ mounted" : {
+
+    },
+    "%@ of one core" : {
+
+    },
+    "%@ remaining" : {
+
+    },
+    "%@ remaining%@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ remaining%2$@."
+          }
+        }
+      }
+    },
+    "%@ unavailable" : {
+
+    },
+    "%@ until full" : {
+
+    },
+    "%@ waiting for data" : {
+
+    },
+    "%@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@ · %@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@ · %3$@"
+          }
+        }
+      }
+    },
+    "%@ – %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ – %2$@"
+          }
+        }
+      }
+    },
+    "%@ — %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ — %2$@"
+          }
+        }
+      }
+    },
+    "%@%@ — %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@%2$@ — %3$@"
+          }
+        }
+      }
+    },
+    "%@, %@ free of %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$@ free of %3$@"
+          }
+        }
+      }
+    },
+    "%@. %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@. %2$@"
+          }
+        }
+      }
+    },
+    "%@/s" : {
+
+    },
+    "%@: %@ of the GPU" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: %2$@ of the GPU"
+          }
+        }
+      }
+    },
+    "%@: %@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: %2$@, %3$@"
+          }
+        }
+      }
+    },
+    "%@: %@, high %@, low %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: %2$@, high %3$@, low %4$@"
+          }
+        }
+      }
+    },
+    "%@: download %@, upload %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: download %2$@, upload %3$@"
+          }
+        }
+      }
+    },
+    "%@: no data in this range" : {
+
+    },
+    "%@: now %@, average %@, low %@, high %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: now %2$@, average %3$@, low %4$@, high %5$@"
+          }
+        }
+      }
+    },
+    "%lld IOPS" : {
+
+    },
+    "%lld W adapter" : {
+
+    },
+    "%lld cores" : {
+
+    },
+    "%lld days away" : {
+
+    },
+    "%lld min" : {
+
+    },
+    "%lld more in Calendar" : {
+
+    },
+    "%lld readings" : {
+
+    },
+    "%lld s" : {
+
+    },
+    "%lld sensors" : {
+
+    },
+    "%lld system processes aren't listed." : {
+
+    },
+    "%lld things are worth a look" : {
+
+    },
+    "%lld%%" : {
+
+    },
+    "%lld-day forecast" : {
+
+    },
+    "%lld. %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld. %2$@"
+          }
+        }
+      }
+    },
+    "%lld/s" : {
+
+    },
+    "%lld–%lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld–%2$lld"
+          }
+        }
+      }
+    },
+    "0" : {
+
+    },
+    "1" : {
+
+    },
+    "1 minute" : {
+
+    },
+    "12-hour" : {
+
+    },
+    "15 minutes" : {
+
+    },
+    "2" : {
+
+    },
+    "24-hour" : {
+
+    },
+    "5 minutes" : {
+
+    },
+    "A clock you compose from tokens, with a calendar, world clocks and sun and moon times inside." : {
+
+    },
+    "A living instrument deck for your Mac." : {
+
+    },
+    "A living instrument deck for your Mac. Compact instruments in the menu bar give you the glance; this window holds the detail — history, rules, sensors and diagnostics." : {
+
+    },
+    "A plain-text report you can save and share yourself. Nothing is sent." : {
+
+    },
+    "A small calendar page with today's date." : {
+
+    },
+    "APFS volumes share their container's space, and local snapshots can hold space that appears as purgeable until macOS removes them." : {
+
+    },
+    "About & Diagnostics" : {
+
+    },
+    "Accent colour" : {
+
+    },
+    "Access StatDeck never requests" : {
+
+    },
+    "Access not granted" : {
+
+    },
+    "Accessibility" : {
+
+    },
+    "Accessibility, Screen Recording, Microphone, Camera, Contacts, Automation, Input Monitoring and Full Disk Access. Global shortcuts use the Carbon hotkey API, which needs none of these." : {
+
+    },
+    "Accessory batteries" : {
+
+    },
+    "Acknowledgements" : {
+
+    },
+    "Actions for %@" : {
+
+    },
+    "Active" : {
+
+    },
+    "Activity" : {
+
+    },
+    "Adapter" : {
+
+    },
+    "Adapter input" : {
+
+    },
+    "Add" : {
+
+    },
+    "Add %@ to favorites" : {
+
+    },
+    "Add App…" : {
+
+    },
+    "Add Clock" : {
+
+    },
+    "Add Element" : {
+
+    },
+    "Add Place" : {
+
+    },
+    "Add Rule" : {
+
+    },
+    "Add World Clock" : {
+
+    },
+    "Add a Place" : {
+
+    },
+    "Add a Place…" : {
+
+    },
+    "Add a place (e.g. Berlin)" : {
+
+    },
+    "Add a place in the Weather section." : {
+
+    },
+    "Add a place to see its weather. You can search by city name; Location access is optional." : {
+
+    },
+    "Add cities or colleagues to see their local time. No permissions needed." : {
+
+    },
+    "Add host or IP address" : {
+
+    },
+    "Add measurements to build one compact instrument." : {
+
+    },
+    "Addresses" : {
+
+    },
+    "Addresses, Wi-Fi names, process names, places and calendar titles are treated as private and are redacted from diagnostics exports by default. Diagnostics are never sent automatically." : {
+
+    },
+    "Age" : {
+
+    },
+    "All day" : {
+
+    },
+    "All lanes share one time axis. Hover or use the arrow keys to compare the same moment." : {
+
+    },
+    "All volumes are hidden. Use “Show hidden” to restore them." : {
+
+    },
+    "All volumes on this disk will be unmounted and the disk ejected. Apps using files on it may lose unsaved work." : {
+
+    },
+    "Allow Location Access…" : {
+
+    },
+    "Allow StatDeck to notify you?" : {
+
+    },
+    "Allow each one when you're ready — they're requested one at a time, and you can skip any. Features keep working as far as they can without them." : {
+
+    },
+    "Allow…" : {
+
+    },
+    "Also notify when it recovers" : {
+
+    },
+    "Also show weather for my current location (asks for Location access)" : {
+
+    },
+    "Altitude now" : {
+
+    },
+    "Analogue clock" : {
+
+    },
+    "Anything this Mac doesn't report is marked as unavailable, never guessed." : {
+
+    },
+    "App" : {
+
+    },
+    "App launcher" : {
+
+    },
+    "Appearance" : {
+
+    },
+    "Apple silicon does not publish a single “CPU temperature”. StatDeck shows the hottest of the SoC die sensors macOS reports." : {
+
+    },
+    "Applies to percentage values; rates and temperatures follow Appearance › Units." : {
+
+    },
+    "Apps you pick appear as buttons at the bottom of the %@ menu." : {
+
+    },
+    "Astronomical algorithms after Jean Meeus and NOAA, implemented locally." : {
+
+    },
+    "Astronomical twilight" : {
+
+    },
+    "Automatic" : {
+
+    },
+    "Automatic updates" : {
+
+    },
+    "Available" : {
+
+    },
+    "BSSID" : {
+
+    },
+    "Back" : {
+
+    },
+    "Background interval" : {
+
+    },
+    "Bars" : {
+
+    },
+    "Bars show user time (solid) over system time (lighter)." : {
+
+    },
+    "Bars, every core" : {
+
+    },
+    "Battery" : {
+
+    },
+    "Battery %@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Battery %1$@, %2$@"
+          }
+        }
+      }
+    },
+    "Battery fully charged" : {
+
+    },
+    "Battery health" : {
+
+    },
+    "Battery history" : {
+
+    },
+    "Battery is low" : {
+
+    },
+    "Battery level with separate layouts for charging and charged. Expand for health and power draw." : {
+
+    },
+    "Battery low" : {
+
+    },
+    "Battery power" : {
+
+    },
+    "Battery: %@" : {
+
+    },
+    "Behaviour" : {
+
+    },
+    "Between specific times" : {
+
+    },
+    "Blue" : {
+
+    },
+    "Blue hour" : {
+
+    },
+    "Bluetooth" : {
+
+    },
+    "Bluetooth access was denied. Allow it in System Settings › Privacy & Security › Bluetooth." : {
+
+    },
+    "Bluetooth accessory" : {
+
+    },
+    "Built to be light: StatDeck measures its own footprint and samples gently in the background." : {
+
+    },
+    "CPU" : {
+
+    },
+    "CPU %@" : {
+
+    },
+    "CPU & GPU" : {
+
+    },
+    "CPU busy for a while" : {
+
+    },
+    "CPU is at %@; load average %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CPU is at %1$@; load average %2$@."
+          }
+        }
+      }
+    },
+    "CPU percentages" : {
+
+    },
+    "CPU usage" : {
+
+    },
+    "CPU, memory, network and power, each on its own." : {
+
+    },
+    "Cached files" : {
+
+    },
+    "Calculated on this Mac; nothing is downloaded." : {
+
+    },
+    "Calendar" : {
+
+    },
+    "Calendar icon" : {
+
+    },
+    "Calendar icon and analogue clock" : {
+
+    },
+    "Calendar icon and time" : {
+
+    },
+    "Calendars" : {
+
+    },
+    "Cancel" : {
+
+    },
+    "Capacity" : {
+
+    },
+    "Chance today" : {
+
+    },
+    "Change in System Settings…" : {
+
+    },
+    "Channel" : {
+
+    },
+    "Charge" : {
+
+    },
+    "Charger disconnected" : {
+
+    },
+    "Charts" : {
+
+    },
+    "Charts will start empty. Settings and rules are kept." : {
+
+    },
+    "Check Now" : {
+
+    },
+    "Check for Updates…" : {
+
+    },
+    "Checked %@" : {
+
+    },
+    "Checked about once a minute." : {
+
+    },
+    "Chip" : {
+
+    },
+    "Choose a month to show" : {
+
+    },
+    "Choose a place to calculate sunrise, sunset, twilight and the moon. Places are shared with Weather, but weather does not need to be turned on." : {
+
+    },
+    "Choose a starting layout" : {
+
+    },
+    "Choose an instrument to configure it." : {
+
+    },
+    "Choose how StatDeck starts" : {
+
+    },
+    "Choose how much history to show" : {
+
+    },
+    "Choose your menu bar" : {
+
+    },
+    "Choose…" : {
+
+    },
+    "City name" : {
+
+    },
+    "Civil twilight" : {
+
+    },
+    "Clear Cached Forecasts" : {
+
+    },
+    "Clear Cached Weather" : {
+
+    },
+    "Clear History" : {
+
+    },
+    "Clear Metric History…" : {
+
+    },
+    "Clear Rule History" : {
+
+    },
+    "Clear filter" : {
+
+    },
+    "Clear metric history?" : {
+
+    },
+    "Clear shortcut" : {
+
+    },
+    "Click an instrument" : {
+
+    },
+    "Clock" : {
+
+    },
+    "Clock %lld" : {
+
+    },
+    "Clock changes" : {
+
+    },
+    "Clocks change this week" : {
+
+    },
+    "Clocks go %@ %lld min on %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Clocks go %1$@ %2$lld min on %3$@"
+          }
+        }
+      }
+    },
+    "Closest to its limit: " : {
+
+    },
+    "Cloud cover" : {
+
+    },
+    "Collecting the first sample" : {
+
+    },
+    "Collecting…" : {
+
+    },
+    "Colour is always paired with a label, symbol or line style." : {
+
+    },
+    "Combined elements" : {
+
+    },
+    "Compose clocks from tokens. Anything outside braces is shown as typed." : {
+
+    },
+    "Compressed" : {
+
+    },
+    "Compressed (original size)" : {
+
+    },
+    "Compressed (physical)" : {
+
+    },
+    "Compressed memory" : {
+
+    },
+    "Compressed memory is app data macOS has squeezed to make room instead of writing it to disk. Compression is fast, so some of it is healthy; lots of compression plus swap activity means the Mac would benefit from more free memory." : {
+
+    },
+    "Compressions" : {
+
+    },
+    "Compute" : {
+
+    },
+    "Condition" : {
+
+    },
+    "Configure" : {
+
+    },
+    "Configure Menu Bar…" : {
+
+    },
+    "Configure menu-bar instruments" : {
+
+    },
+    "Connection" : {
+
+    },
+    "Connectivity" : {
+
+    },
+    "Continue" : {
+
+    },
+    "Cooldown" : {
+
+    },
+    "Copy" : {
+
+    },
+    "Copy %@" : {
+
+    },
+    "Copy Instructions" : {
+
+    },
+    "Copy Process ID" : {
+
+    },
+    "Copy address" : {
+
+    },
+    "Core clusters" : {
+
+    },
+    "Core clusters draws one bar per cluster; every core draws one narrow bar per core." : {
+
+    },
+    "Cores" : {
+
+    },
+    "Create a “Days until clock change” rule in Rules to be notified ahead of time." : {
+
+    },
+    "Current" : {
+
+    },
+    "Current Location" : {
+
+    },
+    "Current download plus upload, with each app's helpers counted toward it." : {
+
+    },
+    "Current temperature for your first place. Expand for hourly and daily forecasts." : {
+
+    },
+    "Current value" : {
+
+    },
+    "Cycle count" : {
+
+    },
+    "DNS servers" : {
+
+    },
+    "Data accessed" : {
+
+    },
+    "Data is out of date" : {
+
+    },
+    "Data read" : {
+
+    },
+    "Data written" : {
+
+    },
+    "Database size" : {
+
+    },
+    "Date" : {
+
+    },
+    "Date and analogue clock" : {
+
+    },
+    "Date and time" : {
+
+    },
+    "Date and time follow your clock format, set in Time & Astronomy." : {
+
+    },
+    "Day length" : {
+
+    },
+    "Daylight-saving transitions for your time zone and zones you chose to watch." : {
+
+    },
+    "Days" : {
+
+    },
+    "Decimals" : {
+
+    },
+    "Decimals: %lld" : {
+
+    },
+    "Decompressions" : {
+
+    },
+    "Default" : {
+
+    },
+    "Default range" : {
+
+    },
+    "Delete" : {
+
+    },
+    "Design capacity" : {
+
+    },
+    "Detail" : {
+
+    },
+    "Device" : {
+
+    },
+    "Dew point" : {
+
+    },
+    "Diagnostics" : {
+
+    },
+    "Differentiate without colour" : {
+
+    },
+    "Disconnected" : {
+
+    },
+    "Discrete" : {
+
+    },
+    "Disk" : {
+
+    },
+    "Disk Utility" : {
+
+    },
+    "Disk free space (%) is 8%" : {
+
+    },
+    "Disk read %@, write %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Disk read %1$@, write %2$@"
+          }
+        }
+      }
+    },
+    "Disks" : {
+
+    },
+    "Download" : {
+
+    },
+    "Download %@, upload %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Download %1$@, upload %2$@"
+          }
+        }
+      }
+    },
+    "Download and read" : {
+
+    },
+    "Download is solid blue, upload is dashed orange." : {
+
+    },
+    "Drag to reorder (left to right)" : {
+
+    },
+    "Drag to reorder sections; untick to hide them." : {
+
+    },
+    "Drag to reorder. Each element can appear in the menu bar, in the menu, or both." : {
+
+    },
+    "Drawing" : {
+
+    },
+    "Drive health" : {
+
+    },
+    "Drive health changed" : {
+
+    },
+    "Drive health: %@" : {
+
+    },
+    "Duplicate" : {
+
+    },
+    "Each becomes a small item in the menu bar. Monitoring for everything else continues in this window." : {
+
+    },
+    "Each provider is read independently; a failure in one never affects the others." : {
+
+    },
+    "Each rule watches one measurement and notifies you once when its condition holds, then again only after it recovers and the cooldown passes." : {
+
+    },
+    "Edit Clock Format…" : {
+
+    },
+    "Edit…" : {
+
+    },
+    "Eject" : {
+
+    },
+    "Eject “%@”?" : {
+
+    },
+    "Eject…" : {
+
+    },
+    "Enable %@" : {
+
+    },
+    "Enabled" : {
+
+    },
+    "Enables" : {
+
+    },
+    "Encrypted" : {
+
+    },
+    "Endurance used" : {
+
+    },
+    "Energy" : {
+
+    },
+    "Energy mode" : {
+
+    },
+    "Energy mode: %@" : {
+
+    },
+    "Energy the kernel bills to each of your processes." : {
+
+    },
+    "Energy use by process" : {
+
+    },
+    "Enter a host name such as example.com, an IP address, or “router”." : {
+
+    },
+    "Estimated" : {
+
+    },
+    "Every hardware instrument, with faster sampling." : {
+
+    },
+    "Everything is running comfortably" : {
+
+    },
+    "Everywhere: click an instrument to expand it, Control-click for Pause and Quit, and use “Open in StatDeck” for the full history. Set a keyboard shortcut for any instrument in Menu Bar." : {
+
+    },
+    "Example notification: Startup disk almost full" : {
+
+    },
+    "Expanded menu" : {
+
+    },
+    "Export Settings…" : {
+
+    },
+    "Exported by StatDeck %@. These changes will be applied:" : {
+
+    },
+    "Exports contain your preferences, rules, places and world clocks. Imports are checked and previewed before anything changes." : {
+
+    },
+    "External USB and Thunderbolt enclosures usually hide the health log, so only drives that publish it are listed." : {
+
+    },
+    "External hosts receive ICMP echo packets from your Mac. Nothing else is sent." : {
+
+    },
+    "Fan %@" : {
+
+    },
+    "Fan control is unavailable" : {
+
+    },
+    "Fan control…" : {
+
+    },
+    "Fans" : {
+
+    },
+    "Fans are controlled by macOS." : {
+
+    },
+    "Favorites" : {
+
+    },
+    "Feels like %@" : {
+
+    },
+    "Filter sensors" : {
+
+    },
+    "Find" : {
+
+    },
+    "For at least" : {
+
+    },
+    "Forget" : {
+
+    },
+    "Format" : {
+
+    },
+    "Frame rate" : {
+
+    },
+    "Free" : {
+
+    },
+    "Free is what the file system has now. Available adds purgeable space macOS can reclaim on demand." : {
+
+    },
+    "Frequency" : {
+
+    },
+    "Frequency & temperature" : {
+
+    },
+    "From" : {
+
+    },
+    "From %@" : {
+
+    },
+    "From Template" : {
+
+    },
+    "From macloving.app" : {
+
+    },
+    "From the NVMe health log. Checked about once a minute." : {
+
+    },
+    "Full charge" : {
+
+    },
+    "Full-charge capacity compared with design capacity. New batteries can exceed their design rating slightly; StatDeck shows at most 100%." : {
+
+    },
+    "GPU" : {
+
+    },
+    "GPU %@" : {
+
+    },
+    "GPU and combined compute" : {
+
+    },
+    "Gauges and popovers stop animating." : {
+
+    },
+    "General" : {
+
+    },
+    "Generate Report" : {
+
+    },
+    "Genuine warnings only" : {
+
+    },
+    "Get Beta Updates" : {
+
+    },
+    "Get Started" : {
+
+    },
+    "Glass controls become solid." : {
+
+    },
+    "Golden hour" : {
+
+    },
+    "Graph width" : {
+
+    },
+    "Graphics" : {
+
+    },
+    "Green" : {
+
+    },
+    "Gusts" : {
+
+    },
+    "H %@  L %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "H %1$@  L %2$@"
+          }
+        }
+      }
+    },
+    "Hardware %@" : {
+
+    },
+    "Healthy and efficient states" : {
+
+    },
+    "Hidden" : {
+
+    },
+    "Hide %@" : {
+
+    },
+    "Hide Steps" : {
+
+    },
+    "Hide from StatDeck" : {
+
+    },
+    "Hide this sensor" : {
+
+    },
+    "History and data" : {
+
+    },
+    "History couldn't be cleared: %@" : {
+
+    },
+    "History is stored only on this Mac, excluded from Time Machine, and never includes per-process records." : {
+
+    },
+    "History range" : {
+
+    },
+    "History, sensors, rules and settings live in the window." : {
+
+    },
+    "Hottest SoC" : {
+
+    },
+    "Hottest SoC die sensor" : {
+
+    },
+    "Hottest SoC sensor" : {
+
+    },
+    "Hottest SoC sensor %@" : {
+
+    },
+    "Hottest SoC sensor at %@" : {
+
+    },
+    "Hours" : {
+
+    },
+    "Hover a chart, or focus it and use the arrow keys, to read exact values." : {
+
+    },
+    "How often %@ is sampled in the background" : {
+
+    },
+    "How to Fix" : {
+
+    },
+    "Humidity" : {
+
+    },
+    "Hysteresis" : {
+
+    },
+    "ICMP echo, one probe per interval. “router” stays on your local network." : {
+
+    },
+    "IPv4" : {
+
+    },
+    "IPv6" : {
+
+    },
+    "Illumination" : {
+
+    },
+    "Immediately" : {
+
+    },
+    "Import" : {
+
+    },
+    "Import Settings…" : {
+
+    },
+    "Import these settings?" : {
+
+    },
+    "In menu bar" : {
+
+    },
+    "Inactive" : {
+
+    },
+    "Include AirPods and Beats (asks for Bluetooth access)" : {
+
+    },
+    "Include System Processes" : {
+
+    },
+    "Include…" : {
+
+    },
+    "Increase contrast" : {
+
+    },
+    "Integrated" : {
+
+    },
+    "Interface" : {
+
+    },
+    "Interfaces" : {
+
+    },
+    "Internet connection lost" : {
+
+    },
+    "Internet is now %@" : {
+
+    },
+    "Jump to a month" : {
+
+    },
+    "Keyboard shortcut to open" : {
+
+    },
+    "Label" : {
+
+    },
+    "Label (optional, e.g. a colleague's name)" : {
+
+    },
+    "Last fired %@" : {
+
+    },
+    "Last updated %@. StatDeck will retry automatically." : {
+
+    },
+    "Latency" : {
+
+    },
+    "Latency %@" : {
+
+    },
+    "Latency: hosts you add receive ICMP echo packets." : {
+
+    },
+    "Launch" : {
+
+    },
+    "Leaves your Mac" : {
+
+    },
+    "Lets rules you create alert you. Only rule alerts are ever sent." : {
+
+    },
+    "Light on your Mac" : {
+
+    },
+    "Link %@" : {
+
+    },
+    "Lists raw SMC temperature and power keys by their codes. Their meaning is not documented for this Mac, so they are never given names." : {
+
+    },
+    "Load" : {
+
+    },
+    "Load average" : {
+
+    },
+    "Loading forecast…" : {
+
+    },
+    "Locale default" : {
+
+    },
+    "Location access was denied, so only the places you added are shown. You can allow it in System Settings › Privacy & Security › Location Services." : {
+
+    },
+    "Logical cores" : {
+
+    },
+    "Logs: open Console and filter by subsystem app.statdeck.StatDeck. Private values are marked private in the log." : {
+
+    },
+    "Look up my public IP address" : {
+
+    },
+    "Look up your public IP address?" : {
+
+    },
+    "Manage in System Settings" : {
+
+    },
+    "Manual (another app)" : {
+
+    },
+    "Maximum capacity" : {
+
+    },
+    "Measure" : {
+
+    },
+    "Measured live. Efficiency is a feature." : {
+
+    },
+    "Measurement" : {
+
+    },
+    "Measuring processes…" : {
+
+    },
+    "Measuring…" : {
+
+    },
+    "Media errors" : {
+
+    },
+    "Memory" : {
+
+    },
+    "Memory %@ used, pressure %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Memory %1$@ used, pressure %2$@"
+          }
+        }
+      }
+    },
+    "Memory footprint" : {
+
+    },
+    "Memory in use" : {
+
+    },
+    "Memory pressure" : {
+
+    },
+    "Memory pressure %@" : {
+
+    },
+    "Memory pressure became %@" : {
+
+    },
+    "Memory pressure critical" : {
+
+    },
+    "Memory pressure is %@" : {
+
+    },
+    "Memory pressure is macOS's own measure of how hard it is working to find memory. Green means apps get what they ask for. Yellow means macOS is compressing memory and may be using swap. Red means apps are waiting for memory; quitting something will help. A nearly full memory bar is normal: macOS keeps files cached until something else needs the space." : {
+
+    },
+    "Menu" : {
+
+    },
+    "Menu Bar" : {
+
+    },
+    "Menu bar" : {
+
+    },
+    "Menu-bar clocks" : {
+
+    },
+    "Menu-bar display" : {
+
+    },
+    "Menu-bar instruments are always monochrome so they sit quietly alongside the system's own items. Colour is used inside menus and this window, where it carries meaning." : {
+
+    },
+    "Menu-bar instruments, units and sampling go back to the %@ layout. Weather places are kept." : {
+
+    },
+    "Menu-bar preview in %@ appearance" : {
+
+    },
+    "Menu-bar tour" : {
+
+    },
+    "Metered connection" : {
+
+    },
+    "Mode" : {
+
+    },
+    "Model" : {
+
+    },
+    "Module" : {
+
+    },
+    "Module default" : {
+
+    },
+    "Modules" : {
+
+    },
+    "Monitor" : {
+
+    },
+    "Monitor keyboard, mouse and trackpad batteries" : {
+
+    },
+    "Monitoring" : {
+
+    },
+    "Monitoring is paused" : {
+
+    },
+    "Monitoring paused" : {
+
+    },
+    "Moon" : {
+
+    },
+    "Moonrise" : {
+
+    },
+    "Moonrise / set" : {
+
+    },
+    "Moonset" : {
+
+    },
+    "More actions for %@" : {
+
+    },
+    "Mount" : {
+
+    },
+    "Mounted at" : {
+
+    },
+    "Move to Front" : {
+
+    },
+    "Name" : {
+
+    },
+    "Nautical twilight" : {
+
+    },
+    "Needs attention" : {
+
+    },
+    "Needs full calendar access (macOS has no read-only option). Events are only shown, never changed." : {
+
+    },
+    "Negotiated" : {
+
+    },
+    "Network" : {
+
+    },
+    "Network rates" : {
+
+    },
+    "Network requests StatDeck can make — only after you turn the feature on:" : {
+
+    },
+    "Neural Engine" : {
+
+    },
+    "New Rule" : {
+
+    },
+    "New rule" : {
+
+    },
+    "Next 14 days" : {
+
+    },
+    "Next 24 hours" : {
+
+    },
+    "Next 48 hours" : {
+
+    },
+    "Next 7 days" : {
+
+    },
+    "Next Tip" : {
+
+    },
+    "Next Year" : {
+
+    },
+    "Next full moon" : {
+
+    },
+    "Next month" : {
+
+    },
+    "Next new moon" : {
+
+    },
+    "Next, macOS will ask for permission. You can change this any time in System Settings › Notifications." : {
+
+    },
+    "No GPU publishes performance statistics on this Mac." : {
+
+    },
+    "No IPv6 route" : {
+
+    },
+    "No accessories reporting." : {
+
+    },
+    "No account, analytics or tracking." : {
+
+    },
+    "No account, key or Location access is needed. Forecasts refresh about every 30 minutes and are cached on this Mac." : {
+
+    },
+    "No accounts, analytics or tracking. Data stays on this Mac." : {
+
+    },
+    "No active alerts from the U.S. National Weather Service." : {
+
+    },
+    "No active alerts." : {
+
+    },
+    "No active network interfaces. Connect to Wi-Fi or Ethernet to see details." : {
+
+    },
+    "No active warnings" : {
+
+    },
+    "No alert feed for this region." : {
+
+    },
+    "No app has a network connection right now." : {
+
+    },
+    "No app is using the GPU." : {
+
+    },
+    "No elements are set to appear in this menu." : {
+
+    },
+    "No events" : {
+
+    },
+    "No events in this window." : {
+
+    },
+    "No fans reported." : {
+
+    },
+    "No history recorded for this range yet" : {
+
+    },
+    "No instruments are enabled. You can add them later in Menu Bar; StatDeck stays available from its window." : {
+
+    },
+    "No internet connection" : {
+
+    },
+    "No places found." : {
+
+    },
+    "No process is using measurable %@ right now." : {
+
+    },
+    "No resource is under strain. Compute, memory, storage and thermals all have headroom." : {
+
+    },
+    "No rule has fired yet." : {
+
+    },
+    "No rules yet. Start from a template such as “Startup disk almost full” or create your own." : {
+
+    },
+    "Noise" : {
+
+    },
+    "None" : {
+
+    },
+    "None of these zones observe daylight saving time." : {
+
+    },
+    "Normal" : {
+
+    },
+    "Normal activity, in the colour you chose in System Settings" : {
+
+    },
+    "Not Now" : {
+
+    },
+    "Not available in this build — fan control is disabled and nothing is installed." : {
+
+    },
+    "Not available on this Mac" : {
+
+    },
+    "Not connected" : {
+
+    },
+    "Not connected." : {
+
+    },
+    "Noteworthy changes" : {
+
+    },
+    "Nothing coming up." : {
+
+    },
+    "Nothing has changed since StatDeck started. Network, power, memory-pressure, thermal and disk changes appear here." : {
+
+    },
+    "Nothing to allow. Your choices work without any permission prompts." : {
+
+    },
+    "Nothing to show yet" : {
+
+    },
+    "Notifications are off" : {
+
+    },
+    "Notifications are turned off for StatDeck in System Settings" : {
+
+    },
+    "Notifications for rules" : {
+
+    },
+    "Notify" : {
+
+    },
+    "Now running on %@" : {
+
+    },
+    "Now: %@" : {
+
+    },
+    "OK" : {
+
+    },
+    "Off" : {
+
+    },
+    "Off by default. Requires contacting an external service." : {
+
+    },
+    "Off until you turn it on. Some devices and firmware versions don't publish battery levels consistently." : {
+
+    },
+    "Off. Turn on in Power." : {
+
+    },
+    "Off. Turning this on asks macOS for calendar access; the calendar grid, world clocks and astronomy don't need it." : {
+
+    },
+    "Oldest sample: %@" : {
+
+    },
+    "On" : {
+
+    },
+    "On Macs with a notch, macOS hides items that don't fit. The Combined instrument saves space." : {
+
+    },
+    "On battery" : {
+
+    },
+    "On power adapter" : {
+
+    },
+    "One Combined instrument for CPU, memory and network." : {
+
+    },
+    "One thing is worth a look" : {
+
+    },
+    "Only when" : {
+
+    },
+    "Open %@" : {
+
+    },
+    "Open %@ in StatDeck" : {
+
+    },
+    "Open Accessibility Settings…" : {
+
+    },
+    "Open Activity Monitor" : {
+
+    },
+    "Open Calendar" : {
+
+    },
+    "Open Its Page" : {
+
+    },
+    "Open StatDeck" : {
+
+    },
+    "Open StatDeck at login" : {
+
+    },
+    "Open StatDeck for everything else" : {
+
+    },
+    "Open System Settings" : {
+
+    },
+    "Open at Login" : {
+
+    },
+    "Open at login" : {
+
+    },
+    "Open in StatDeck" : {
+
+    },
+    "Opens %@" : {
+
+    },
+    "Opens the %@ instrument. Control-click for more options." : {
+
+    },
+    "Optional features" : {
+
+    },
+    "Orange" : {
+
+    },
+    "Out of date" : {
+
+    },
+    "Overview" : {
+
+    },
+    "Page-ins" : {
+
+    },
+    "Page-ins / outs" : {
+
+    },
+    "Page-outs" : {
+
+    },
+    "Paging and compression" : {
+
+    },
+    "Patterns and shapes mark warnings and categories." : {
+
+    },
+    "Pause" : {
+
+    },
+    "Pause Monitoring" : {
+
+    },
+    "Pause all monitoring" : {
+
+    },
+    "Percent" : {
+
+    },
+    "Percentage decimals" : {
+
+    },
+    "Permissions & Privacy" : {
+
+    },
+    "Permissions for your choices" : {
+
+    },
+    "Permissions only when needed" : {
+
+    },
+    "Pick a starting set of instruments. You can change them later in Menu Bar." : {
+
+    },
+    "Pick your instruments" : {
+
+    },
+    "Place" : {
+
+    },
+    "Place search: geocoding-api.open-meteo.com receives the text you type." : {
+
+    },
+    "Places: %@" : {
+
+    },
+    "Polar day: the sun does not set." : {
+
+    },
+    "Polar night: the sun does not rise." : {
+
+    },
+    "Power" : {
+
+    },
+    "Power adapter" : {
+
+    },
+    "Power draw" : {
+
+    },
+    "Power-on hours" : {
+
+    },
+    "Precipitation" : {
+
+    },
+    "Precipitation (1 h)" : {
+
+    },
+    "Press, then type a key combination that includes Command, Option or Control." : {
+
+    },
+    "Pressure" : {
+
+    },
+    "Pressure %@" : {
+
+    },
+    "Pressure %@, %@ in use" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Pressure %1$@, %2$@ in use"
+          }
+        }
+      }
+    },
+    "Pressure and usage history" : {
+
+    },
+    "Preview" : {
+
+    },
+    "Previous" : {
+
+    },
+    "Previous Year" : {
+
+    },
+    "Previous month" : {
+
+    },
+    "Primary" : {
+
+    },
+    "Primary network changed to %@" : {
+
+    },
+    "Processor history" : {
+
+    },
+    "Processors are saturated" : {
+
+    },
+    "Public IP: api.ipify.org and api6.ipify.org receive a plain HTTPS request." : {
+
+    },
+    "Public IPv4" : {
+
+    },
+    "Public address" : {
+
+    },
+    "Purgeable" : {
+
+    },
+    "Purgeable (est.)" : {
+
+    },
+    "Purple" : {
+
+    },
+    "Quiet until %@" : {
+
+    },
+    "Quit StatDeck" : {
+
+    },
+    "Rate" : {
+
+    },
+    "Rate decimals" : {
+
+    },
+    "Rated power" : {
+
+    },
+    "Rates and units" : {
+
+    },
+    "Rates need two samples, so values appear after a second or two." : {
+
+    },
+    "Read" : {
+
+    },
+    "Read-only" : {
+
+    },
+    "Real measurements" : {
+
+    },
+    "Real measurements only. Anything this Mac can't report is labelled, never guessed." : {
+
+    },
+    "Recent history is kept at 10-second resolution for 12 hours, 2-minute resolution for 3 days and 15-minute resolution for 28 days, then deleted." : {
+
+    },
+    "Record Shortcut" : {
+
+    },
+    "Red" : {
+
+    },
+    "Redact private details (addresses, network and device names, places, process names)" : {
+
+    },
+    "Reduce motion" : {
+
+    },
+    "Reduce transparency" : {
+
+    },
+    "Refresh" : {
+
+    },
+    "Refresh Weather" : {
+
+    },
+    "Refresh now (respects the provider's rate limits)" : {
+
+    },
+    "Registers StatDeck as a login item." : {
+
+    },
+    "Release notes are not bundled with this build." : {
+
+    },
+    "Remove" : {
+
+    },
+    "Remove %@" : {
+
+    },
+    "Remove %@ from favorites" : {
+
+    },
+    "Remove Login Item" : {
+
+    },
+    "Remove clock" : {
+
+    },
+    "Renderer" : {
+
+    },
+    "Report a Problem…" : {
+
+    },
+    "Request Access" : {
+
+    },
+    "Reset" : {
+
+    },
+    "Reset All StatDeck Data…" : {
+
+    },
+    "Reset Everything" : {
+
+    },
+    "Reset Network Session Totals" : {
+
+    },
+    "Reset all StatDeck data?" : {
+
+    },
+    "Resident memory" : {
+
+    },
+    "Restore Defaults, Keep Rules" : {
+
+    },
+    "Restore Defaults…" : {
+
+    },
+    "Restore Everything to Defaults" : {
+
+    },
+    "Restore default settings?" : {
+
+    },
+    "Resume" : {
+
+    },
+    "Resume Monitoring" : {
+
+    },
+    "Resume monitoring" : {
+
+    },
+    "Resume monitoring to see live values. History has a gap for the paused period." : {
+
+    },
+    "Reveal in Finder" : {
+
+    },
+    "Router" : {
+
+    },
+    "Rows" : {
+
+    },
+    "Rule history" : {
+
+    },
+    "Rule history couldn't be cleared: %@" : {
+
+    },
+    "Rule is active: %@ %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Rule is active: %1$@ %2$@."
+          }
+        }
+      }
+    },
+    "Rules" : {
+
+    },
+    "Rules still run and their events are recorded in Rule history below. Turn on notifications to also see banners." : {
+
+    },
+    "Running for" : {
+
+    },
+    "Running on %@" : {
+
+    },
+    "Sample less often in Low Power Mode" : {
+
+    },
+    "Save" : {
+
+    },
+    "Save Report…" : {
+
+    },
+    "Scale" : {
+
+    },
+    "Search" : {
+
+    },
+    "Search time zones (e.g. Tokyo)" : {
+
+    },
+    "Second line" : {
+
+    },
+    "Seconds" : {
+
+    },
+    "Security" : {
+
+    },
+    "See its details, recent history and the busiest apps." : {
+
+    },
+    "Seeing and transparency need an astronomy forecast service; StatDeck's current providers don't supply them, so they are not shown. Cloud cover is in Weather." : {
+
+    },
+    "Select an element to change how it's drawn." : {
+
+    },
+    "Semantic palette" : {
+
+    },
+    "Send Test Notification" : {
+
+    },
+    "Send a test notification for this rule now" : {
+
+    },
+    "Sends the coordinates of places you add to Open-Meteo. No Location access needed for places you search for." : {
+
+    },
+    "Sensor providers" : {
+
+    },
+    "Sensors & Fans" : {
+
+    },
+    "Series" : {
+
+    },
+    "Service: ipify.org over HTTPS. It sees only your public IP address." : {
+
+    },
+    "Session" : {
+
+    },
+    "Session ↓ %@ ↑ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Session ↓ %1$@ ↑ %2$@"
+          }
+        }
+      }
+    },
+    "Settings file" : {
+
+    },
+    "Settings…" : {
+
+    },
+    "Several measurements in one compact item — ideal for notched menu bars." : {
+
+    },
+    "Severe weather alerts" : {
+
+    },
+    "Severe weather at %@" : {
+
+    },
+    "Shaded: civil, nautical and astronomical twilight" : {
+
+    },
+    "Shortcuts work in any app. If the instrument is hidden, the shortcut opens its page instead." : {
+
+    },
+    "Show" : {
+
+    },
+    "Show %@ in the menu bar" : {
+
+    },
+    "Show %lld" : {
+
+    },
+    "Show %lld hidden" : {
+
+    },
+    "Show %lld hidden sensors" : {
+
+    },
+    "Show StatDeck in the Dock" : {
+
+    },
+    "Show Upcoming Events…" : {
+
+    },
+    "Show a short label" : {
+
+    },
+    "Show in the Dock" : {
+
+    },
+    "Show system processes too; explained in Permissions & Privacy" : {
+
+    },
+    "Show unidentified SMC keys" : {
+
+    },
+    "Show upcoming calendar events?" : {
+
+    },
+    "Showing the last forecast. Refresh failed: %@" : {
+
+    },
+    "Shows how busy the GPU is. Frequency and power appear when this Mac publishes them." : {
+
+    },
+    "Shows total processor use. Expand it for each core class, load averages and the busiest apps." : {
+
+    },
+    "Signal" : {
+
+    },
+    "Signal / noise" : {
+
+    },
+    "Signal-to-noise" : {
+
+    },
+    "Since StatDeck started" : {
+
+    },
+    "Since boot ↓ %@ ↑ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Since boot ↓ %1$@ ↑ %2$@"
+          }
+        }
+      }
+    },
+    "SoC running hot" : {
+
+    },
+    "Solar noon" : {
+
+    },
+    "Some data couldn't be deleted: %@" : {
+
+    },
+    "Some values were out of range and were corrected:" : {
+
+    },
+    "Something went wrong" : {
+
+    },
+    "Sort" : {
+
+    },
+    "Sort by" : {
+
+    },
+    "Sound" : {
+
+    },
+    "Source" : {
+
+    },
+    "Spacing" : {
+
+    },
+    "Spare capacity" : {
+
+    },
+    "Speculative" : {
+
+    },
+    "Standard" : {
+
+    },
+    "Start Using StatDeck" : {
+
+    },
+    "Startup and presence" : {
+
+    },
+    "Startup disk %@ used, %@ free" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Startup disk %1$@ used, %2$@ free"
+          }
+        }
+      }
+    },
+    "Startup disk almost full" : {
+
+    },
+    "Startup-disk space at a glance, with read/write activity and drive health inside." : {
+
+    },
+    "StatDeck" : {
+
+    },
+    "StatDeck asks for nothing at launch. Each permission below is requested only when you turn on the feature that needs it, and every feature keeps working as far as it can without it." : {
+
+    },
+    "StatDeck can't read your calendars. Allow Full Access in System Settings › Privacy & Security › Calendars." : {
+
+    },
+    "StatDeck checks macloving.app for signed updates. Beta updates arrive before everyone else gets them." : {
+
+    },
+    "StatDeck couldn't complete that" : {
+
+    },
+    "StatDeck follows these System Settings › Accessibility › Display options automatically." : {
+
+    },
+    "StatDeck has no accounts, advertising, analytics, telemetry or cloud sync. Measurements, history, settings and rule history stay on this Mac." : {
+
+    },
+    "StatDeck keeps preferences for disks it has seen before." : {
+
+    },
+    "StatDeck only sends notifications for rules you create — never marketing, tips or reminders. Here's what one looks like:" : {
+
+    },
+    "StatDeck samples gently and shows its own footprint." : {
+
+    },
+    "StatDeck shows how your Mac is doing in the menu bar: processor, memory, network, temperatures and battery. Its window keeps the history." : {
+
+    },
+    "StatDeck starts in the menu bar when you log in, without opening its window." : {
+
+    },
+    "StatDeck will make an HTTPS request to api.ipify.org (and api6.ipify.org for IPv6) about every 15 minutes. That service sees your public IP address, as any website would. No interface names, local addresses or identifiers are sent." : {
+
+    },
+    "StatDeck will register itself to open at login when you finish; macOS may show a notification about it." : {
+
+    },
+    "StatDeck's own footprint" : {
+
+    },
+    "State" : {
+
+    },
+    "Stays on your Mac" : {
+
+    },
+    "Step %lld of %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Step %1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "Stop Clock-Change Warnings" : {
+
+    },
+    "Stop Including System Processes" : {
+
+    },
+    "Storage" : {
+
+    },
+    "Storage sizes" : {
+
+    },
+    "Stronger chart lines, borders and high-contrast colours." : {
+
+    },
+    "Style" : {
+
+    },
+    "Sun" : {
+
+    },
+    "Sun and moon" : {
+
+    },
+    "Sun and moon altitude today" : {
+
+    },
+    "Sun peaks at %lld degrees at %@. Moon peaks at %lld degrees at %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Sun peaks at %1$lld degrees at %2$@. Moon peaks at %3$lld degrees at %4$@."
+          }
+        }
+      }
+    },
+    "Sunrise" : {
+
+    },
+    "Sunrise and sunset in %@, %@ of daylight" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Sunrise and sunset in %1$@, %2$@ of daylight"
+          }
+        }
+      }
+    },
+    "Sunrise · %@" : {
+
+    },
+    "Sunset" : {
+
+    },
+    "Swap" : {
+
+    },
+    "Swap history" : {
+
+    },
+    "Swap used" : {
+
+    },
+    "Swap-ins" : {
+
+    },
+    "Swap-outs" : {
+
+    },
+    "Switch to Detailed to see every sensor." : {
+
+    },
+    "System" : {
+
+    },
+    "System power" : {
+
+    },
+    "System power %@" : {
+
+    },
+    "System power from the SMC; component power modelled by macOS." : {
+
+    },
+    "System processes show resident memory; macOS doesn't share their footprint." : {
+
+    },
+    "System volumes" : {
+
+    },
+    "Taking the first readings" : {
+
+    },
+    "Temperature" : {
+
+    },
+    "Temperature unit" : {
+
+    },
+    "Temperatures by area" : {
+
+    },
+    "Template" : {
+
+    },
+    "Test" : {
+
+    },
+    "The Weather instrument needs weather turned on in the next step." : {
+
+    },
+    "The disk %@ is no longer attached." : {
+
+    },
+    "The drive reports wear or media errors." : {
+
+    },
+    "The hottest SoC sensor and fan speed. Every published sensor is listed in Sensors & Fans." : {
+
+    },
+    "The last 500 events are kept on this Mac." : {
+
+    },
+    "The ring shows how much memory is in use. Open it to see macOS's memory pressure, which is what matters." : {
+
+    },
+    "The text you type is sent to Open-Meteo's geocoding service to find matching places." : {
+
+    },
+    "The time follows your clock's 12- or 24-hour and seconds settings." : {
+
+    },
+    "The value must move back past the threshold by this much before the rule counts as recovered, so a value hovering near the line doesn't flap." : {
+
+    },
+    "The volume will be unmounted but the disk stays connected. You can mount it again from here." : {
+
+    },
+    "The weather provider asked StatDeck to slow down. Next attempt %@." : {
+
+    },
+    "Theme" : {
+
+    },
+    "Thermal" : {
+
+    },
+    "Thermal history" : {
+
+    },
+    "Thermal state" : {
+
+    },
+    "Thermal state is %@" : {
+
+    },
+    "Thermal state: %@." : {
+
+    },
+    "Thermals" : {
+
+    },
+    "These are off unless you choose them. Nothing is requested yet — the next step shows exactly what each choice needs." : {
+
+    },
+    "These instruments will appear at the right of your menu bar:" : {
+
+    },
+    "They're at the right of the menu bar, next to the clock." : {
+
+    },
+    "This Mac" : {
+
+    },
+    "This Mac has no Wi-Fi interface, or it hasn't reported yet." : {
+
+    },
+    "This Mac has no fans, or they don't report to the System Management Controller." : {
+
+    },
+    "This deletes metric history, rule history, cached weather and all settings, then shows the welcome guide. It can't be undone." : {
+
+    },
+    "This forecast is out of date (updated %@)." : {
+
+    },
+    "This model is not in StatDeck's verified table yet. Values are still validated against physical ranges, and unknown keys are never named." : {
+
+    },
+    "Threshold" : {
+
+    },
+    "Tiler" : {
+
+    },
+    "Time" : {
+
+    },
+    "Time & Astronomy" : {
+
+    },
+    "Time zone" : {
+
+    },
+    "Timeline" : {
+
+    },
+    "Today" : {
+
+    },
+    "Today's date, in your region's format." : {
+
+    },
+    "Tokens" : {
+
+    },
+    "Tomorrow" : {
+
+    },
+    "Top apps" : {
+
+    },
+    "Top processes" : {
+
+    },
+    "Top processes by disk activity" : {
+
+    },
+    "Top processes by memory" : {
+
+    },
+    "Total" : {
+
+    },
+    "Traffic history" : {
+
+    },
+    "Transmit rate" : {
+
+    },
+    "Try Again" : {
+
+    },
+    "Turn Off Upcoming Events" : {
+
+    },
+    "Turn Off Weather" : {
+
+    },
+    "Turn On" : {
+
+    },
+    "Turn On Notifications…" : {
+
+    },
+    "Turn On Weather and Add a Place…" : {
+
+    },
+    "Turned on from its own section, where StatDeck explains what it sends or accesses." : {
+
+    },
+    "Type" : {
+
+    },
+    "Type shortcut…" : {
+
+    },
+    "U.S. weather alerts from the National Weather Service (public domain)." : {
+
+    },
+    "U.S. weather alerts: api.weather.gov receives the coordinates of U.S. places." : {
+
+    },
+    "UV index" : {
+
+    },
+    "Uninterruptible power supplies" : {
+
+    },
+    "Units" : {
+
+    },
+    "Units and precision" : {
+
+    },
+    "Unmount" : {
+
+    },
+    "Unmount “%@”?" : {
+
+    },
+    "Unmounted this session" : {
+
+    },
+    "Unmount…" : {
+
+    },
+    "Unnamed adapter" : {
+
+    },
+    "Unsafe shutdowns" : {
+
+    },
+    "Until" : {
+
+    },
+    "Until %@" : {
+
+    },
+    "Up to 8 targets." : {
+
+    },
+    "Upcoming calendar events" : {
+
+    },
+    "Upcoming events" : {
+
+    },
+    "Update every" : {
+
+    },
+    "Updated %@" : {
+
+    },
+    "Updates" : {
+
+    },
+    "Updates are off in this test run." : {
+
+    },
+    "Upload" : {
+
+    },
+    "Upload above, download below. Expand for interfaces, Wi-Fi details and latency." : {
+
+    },
+    "Upload and write (dashed lines), and elevated states worth attention" : {
+
+    },
+    "Uptime" : {
+
+    },
+    "Use a different layout when charged" : {
+
+    },
+    "Use a different layout while charging" : {
+
+    },
+    "Use the left and right arrow keys to inspect values." : {
+
+    },
+    "Used" : {
+
+    },
+    "User" : {
+
+    },
+    "User / System / Idle" : {
+
+    },
+    "VPN active" : {
+
+    },
+    "VPN connected" : {
+
+    },
+    "VPN disconnected" : {
+
+    },
+    "Value" : {
+
+    },
+    "Version %@" : {
+
+    },
+    "View" : {
+
+    },
+    "Visibility" : {
+
+    },
+    "Voltage" : {
+
+    },
+    "Volumes" : {
+
+    },
+    "Waiting for sensors." : {
+
+    },
+    "Waiting…" : {
+
+    },
+    "Wake-ups" : {
+
+    },
+    "Warn Before Clock Changes" : {
+
+    },
+    "Weather" : {
+
+    },
+    "Weather data by Open-Meteo.com, licensed CC BY 4.0. Place search uses GeoNames data (CC BY 4.0) via Open-Meteo." : {
+
+    },
+    "Weather is off" : {
+
+    },
+    "Weather is off. Turn it on in the Weather section." : {
+
+    },
+    "Weather preferences" : {
+
+    },
+    "Weather, calendar events and rule alerts ask when you turn them on." : {
+
+    },
+    "Weather: api.open-meteo.com receives the latitude and longitude of places you add." : {
+
+    },
+    "Week %lld" : {
+
+    },
+    "Week numbers" : {
+
+    },
+    "Week starts" : {
+
+    },
+    "Welcome to StatDeck" : {
+
+    },
+    "What StatDeck would require before offering it:" : {
+
+    },
+    "What does this mean?" : {
+
+    },
+    "What's new" : {
+
+    },
+    "When" : {
+
+    },
+    "When charged or holding charge" : {
+
+    },
+    "When off, StatDeck appears in the Dock only while its window is open." : {
+
+    },
+    "When off, StatDeck appears in the Dock only while this window is open. Reopen it from any instrument's menu." : {
+
+    },
+    "When you turn weather on, StatDeck asks Open-Meteo (open-meteo.com) for the forecast at the places you add, sending only each place's latitude and longitude over HTTPS. U.S. locations also query the National Weather Service for severe-weather alerts. Searching for a place sends the text you type to Open-Meteo's geocoding service." : {
+
+    },
+    "Where memory is going" : {
+
+    },
+    "Whether banners stay on screen is ultimately set in System Settings › Notifications › StatDeck." : {
+
+    },
+    "While charging" : {
+
+    },
+    "While this page or its menu is open, StatDeck samples every %@." : {
+
+    },
+    "While visible" : {
+
+    },
+    "Why" : {
+
+    },
+    "Wi-Fi" : {
+
+    },
+    "Wi-Fi is off or not present." : {
+
+    },
+    "Wi-Fi is turned off." : {
+
+    },
+    "Width" : {
+
+    },
+    "Width is fixed for the widest possible value, so the menu bar doesn't shift as numbers change." : {
+
+    },
+    "Wind" : {
+
+    },
+    "Wired" : {
+
+    },
+    "Wireless" : {
+
+    },
+    "Without it" : {
+
+    },
+    "World clocks" : {
+
+    },
+    "Write" : {
+
+    },
+    "Yesterday" : {
+
+    },
+    "You can change everything later in Menu Bar." : {
+
+    },
+    "You can review or change any permission later in Permissions & Privacy." : {
+
+    },
+    "Your deck is ready" : {
+
+    },
+    "Your fans are currently controlled by macOS, which is always safe." : {
+
+    },
+    "Your instruments are in the menu bar" : {
+
+    },
+    "Your privacy" : {
+
+    },
+    "Your settings file was damaged, so StatDeck restored the previous good copy." : {
+
+    },
+    "a disk" : {
+
+    },
+    "a place" : {
+
+    },
+    "avg %@" : {
+
+    },
+    "back" : {
+
+    },
+    "copy" : {
+
+    },
+    "dark" : {
+
+    },
+    "excluded" : {
+
+    },
+    "for %@" : {
+
+    },
+    "forward" : {
+
+    },
+    "free of %@" : {
+
+    },
+    "has events" : {
+
+    },
+    "hidden" : {
+
+    },
+    "in %lld days" : {
+
+    },
+    "included" : {
+
+    },
+    "light" : {
+
+    },
+    "link-local" : {
+
+    },
+    "macOS" : {
+
+    },
+    "macOS does not let other apps detect whether an application is “not responding” through a public interface, so StatDeck does not mark frozen apps." : {
+
+    },
+    "macOS doesn't share system processes' %@ use, so only yours are listed." : {
+
+    },
+    "macOS is compressing or swapping to keep apps running. Swap in use: %@." : {
+
+    },
+    "macOS is limiting performance to cool down" : {
+
+    },
+    "macOS is waiting for you to approve StatDeck in System Settings › General › Login Items & Extensions." : {
+
+    },
+    "macOS offers no supported way for apps to change the energy mode, so StatDeck opens Battery settings instead." : {
+
+    },
+    "macOS refused to mount the volume." : {
+
+    },
+    "macOS reports that no network path is available." : {
+
+    },
+    "macOS will ask you to give StatDeck full access to your calendars, because reading events requires it. StatDeck only reads event titles, times and calendar names to show them here, never changes anything, and nothing leaves your Mac. World clocks and astronomy work without this." : {
+
+    },
+    "mask %@" : {
+
+    },
+    "max %@" : {
+
+    },
+    "memory" : {
+
+    },
+    "no reply" : {
+
+    },
+    "none" : {
+
+    },
+    "none allocated" : {
+
+    },
+    "now" : {
+
+    },
+    "of %@" : {
+
+    },
+    "of %@ allocated" : {
+
+    },
+    "of %lld die sensors" : {
+
+    },
+    "router" : {
+
+    },
+    "scheduled" : {
+
+    },
+    "since %@" : {
+
+    },
+    "today" : {
+
+    },
+    "unavailable" : {
+
+    },
+    "up %@" : {
+
+    },
+    "°C" : {
+
+    },
+    "°F" : {
+
+    },
+    "·" : {
+
+    },
+    "· Position rounded to about 1 km" : {
+
+    },
+    "“%@” display" : {
+
+    },
+    "“All physical interfaces” adds Wi-Fi, Ethernet and similar links and leaves out VPN tunnels, so traffic isn't counted twice." : {
+
+    },
+    "•" : {
+
+    },
+    "• %@" : {
+
+    },
+    "• A Developer ID–signed build and a helper installed with your explicit approval." : {
+
+    },
+    "• Speeds never below Apple's automatic minimum, with smooth ramping and a return to automatic on quit, sleep, crash or overheating." : {
+
+    },
+    "• The helper verifying StatDeck's signature on every connection and accepting only typed fan requests." : {
+
+    },
+    "↑ %@" : {
+
+    },
+    "↓ %@  ↑ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "↓ %1$@  ↑ %2$@"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

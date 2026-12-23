@@ -1,0 +1,17 @@
+# Build output
+build/
+dist/
+.build/
+DerivedData/
+*.xcresult
+
+# Xcode per-user state
+xcuserdata/
+*.xcuserstate
+
+# macOS
+.DS_Store
+
+# Local signing identity
+Config/Signing.local.xcconfig
+graphify-out/
