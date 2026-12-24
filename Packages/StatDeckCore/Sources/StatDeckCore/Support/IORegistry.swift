@@ -13,6 +13,12 @@ public enum DeckLog {
     public static let app = Logger(subsystem: subsystem, category: "app")
 }
 
+/// The host port, fetched once: every `mach_host_self()` call adds a send-right reference
+/// that is never given back.
+enum HostPort {
+    static let shared: host_t = mach_host_self()
+}
+
 /// Small, allocation-conscious helpers over the IOKit registry.
 enum IORegistry {
     /// Calls `body` for each service matching `matching`. Objects are released afterwards.

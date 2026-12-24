@@ -1,6 +1,7 @@
 //  NetworkNative.c — 64-bit interface counters and an unprivileged ICMP echo.
 
 #include "StatDeckNative.h"
+#include <stdatomic.h>
 #include <stdlib.h>
 #include <string.h>
 #include <errno.h>
@@ -22,12 +23,27 @@
 int sd_net_read_counters(SDNetCounters *out, int capacity) {
     if (!out || capacity <= 0) return -1;
     int mib[6] = { CTL_NET, PF_ROUTE, 0, 0, NET_RT_IFLIST2, 0 };
+    // Asking for the size costs the kernel as much as reading the list, so the size that worked
+    // last time is tried first and asked for again only when the list has outgrown it.
+    static _Atomic size_t lastSize = 0;
     size_t length = 0;
-    if (sysctl(mib, 6, NULL, &length, NULL, 0) != 0 || length == 0) return -1;
-    length += 4096; // interfaces can appear between the two calls
-    char *buffer = malloc(length);
+    char *buffer = NULL;
+    for (int attempt = 0; attempt < 3; attempt++) {
+        size_t capacityBytes = attempt == 0 ? lastSize : 0;
+        if (capacityBytes == 0) {
+            if (sysctl(mib, 6, NULL, &capacityBytes, NULL, 0) != 0 || capacityBytes == 0) return -1;
+            capacityBytes += 4096; // interfaces can appear between the two calls
+        }
+        buffer = malloc(capacityBytes);
+        if (!buffer) return -1;
+        length = capacityBytes;
+        if (sysctl(mib, 6, buffer, &length, NULL, 0) == 0) { lastSize = capacityBytes; break; }
+        int failure = errno;
+        free(buffer);
+        buffer = NULL;
+        if (failure != ENOMEM) return -1;
+    }
     if (!buffer) return -1;
-    if (sysctl(mib, 6, buffer, &length, NULL, 0) != 0) { free(buffer); return -1; }
 
     int written = 0;
     char *end = buffer + length;
@@ -118,6 +134,8 @@ int sd_icmp_echo(const char *address, int timeoutMs, uint16_t identifier, uint16
         return -4;
     }
 
+    // The kernel hands every echo reply to every ICMP socket, so replies to other programs'
+    // pings arrive here too: both the identifier and the sequence must match.
     int remaining = timeoutMs;
     while (remaining > 0) {
         struct pollfd pfd = { .fd = fd, .events = POLLIN };
@@ -138,7 +156,7 @@ int sd_icmp_echo(const char *address, int timeoutMs, uint16_t identifier, uint16
             }
             if ((size_t)received < offset + 8) continue;
             struct icmp *icmp = (struct icmp *)(reply + offset);
-            if (icmp->icmp_type == ICMP_ECHOREPLY && ntohs(icmp->icmp_seq) == sequence) {
+            if (icmp->icmp_type == ICMP_ECHOREPLY && ntohs(icmp->icmp_id) == identifier && ntohs(icmp->icmp_seq) == sequence) {
                 *outRTT = (double)(now - start) / 1e6;
                 close(fd);
                 return 0;
@@ -146,7 +164,7 @@ int sd_icmp_echo(const char *address, int timeoutMs, uint16_t identifier, uint16
         } else {
             if ((size_t)received < sizeof(struct icmp6_hdr)) continue;
             struct icmp6_hdr *icmp6 = (struct icmp6_hdr *)reply;
-            if (icmp6->icmp6_type == ICMP6_ECHO_REPLY && ntohs(icmp6->icmp6_seq) == sequence) {
+            if (icmp6->icmp6_type == ICMP6_ECHO_REPLY && ntohs(icmp6->icmp6_id) == identifier && ntohs(icmp6->icmp6_seq) == sequence) {
                 *outRTT = (double)(now - start) / 1e6;
                 close(fd);
                 return 0;

@@ -54,6 +54,13 @@ public actor DiskCollector: MetricCollector {
         var isNetwork: Bool
     }
 
+    /// Network and FUSE file systems may report any block count ("unlimited" is often all
+    /// ones), so the product saturates instead of trapping.
+    static func bytes(blocks: UInt64, blockSize: UInt64) -> UInt64 {
+        let (product, overflow) = blocks.multipliedReportingOverflow(by: blockSize)
+        return overflow ? .max : product
+    }
+
     private func scanVolumes() -> [VolumeInfo] {
         var mounts: UnsafeMutablePointer<statfs>?
         let count = getmntinfo(&mounts, MNT_NOWAIT)   // never blocks on unreachable network mounts
@@ -73,8 +80,8 @@ public actor DiskCollector: MetricCollector {
             let isRoot = flags & UInt32(MNT_ROOTFS) != 0 || mountPoint == "/"
             let bsd = from.hasPrefix("/dev/") ? String(from.dropFirst(5)) : nil
             let blockSize = UInt64(fs.f_bsize)
-            var total = UInt64(fs.f_blocks) * blockSize
-            var free = UInt64(fs.f_bavail) * blockSize
+            var total = Self.bytes(blocks: UInt64(fs.f_blocks), blockSize: blockSize)
+            var free = Self.bytes(blocks: UInt64(fs.f_bavail), blockSize: blockSize)
             var important: UInt64?
             var name = (mountPoint as NSString).lastPathComponent
             var uuid: String?
@@ -90,8 +97,8 @@ public actor DiskCollector: MetricCollector {
                                                  .volumeAvailableCapacityForImportantUsageKey, .volumeLocalizedNameKey,
                                                  .volumeUUIDStringKey, .volumeIsEncryptedKey]
                 if let values = try? url.resourceValues(forKeys: keys) {
-                    if let v = values.volumeTotalCapacity { total = UInt64(v) }
-                    if let v = values.volumeAvailableCapacity { free = UInt64(v) }
+                    if let v = values.volumeTotalCapacity { total = UInt64(max(0, v)) }
+                    if let v = values.volumeAvailableCapacity { free = UInt64(max(0, v)) }
                     if let v = values.volumeAvailableCapacityForImportantUsage, v > 0 { important = UInt64(v) }
                     if let v = values.volumeLocalizedName, !v.isEmpty { name = v }
                     uuid = values.volumeUUIDString

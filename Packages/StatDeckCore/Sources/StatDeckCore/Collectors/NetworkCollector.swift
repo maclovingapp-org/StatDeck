@@ -55,13 +55,21 @@ public actor NetworkCollector: MetricCollector {
             seenKeys.formUnion([inKey, outKey])
             let inRate = rates.rate(for: inKey, value: c.inBytes, at: t) ?? 0
             let outRate = rates.rate(for: outKey, value: c.outBytes, at: t) ?? 0
-            let meta = interfaceMetadata[name]
-            let kind = meta?.kind ?? NetworkClassifier.kind(bsdName: name, scType: nil)
+            let meta: (name: String, kind: InterfaceKind, mac: String?)
+            if let known = interfaceMetadata[name] {
+                meta = known
+            } else {
+                // Kept with the rest until the next refresh: building the localized name on
+                // every sample was a tenth of this collector's cost.
+                let kind = NetworkClassifier.kind(bsdName: name, scType: nil)
+                meta = (NetworkClassifier.fallbackName(bsdName: name, kind: kind), kind, nil)
+                interfaceMetadata[name] = meta
+            }
             let flags = c.flags
             interfaces.append(NetworkInterfaceInfo(
-                bsdName: name, displayName: meta?.name ?? NetworkClassifier.fallbackName(bsdName: name, kind: kind),
-                kind: kind, isUp: flags & UInt32(IFF_UP) != 0, isRunning: flags & UInt32(IFF_RUNNING) != 0,
-                hardwareAddress: meta?.mac, linkSpeedBitsPerSecond: c.baudrate > 0 ? c.baudrate : nil, mtu: nil,
+                bsdName: name, displayName: meta.name,
+                kind: meta.kind, isUp: flags & UInt32(IFF_UP) != 0, isRunning: flags & UInt32(IFF_RUNNING) != 0,
+                hardwareAddress: meta.mac, linkSpeedBitsPerSecond: c.baudrate > 0 ? c.baudrate : nil, mtu: nil,
                 addresses: addresses[name] ?? [], inBytesPerSecond: inRate, outBytesPerSecond: outRate,
                 totalInBytes: c.inBytes, totalOutBytes: c.outBytes, isPrimary: name == global.primary))
         }

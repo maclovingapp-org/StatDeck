@@ -54,6 +54,11 @@ public struct TierAggregator: Sendable {
                           minimum: row.minimum, maximum: row.maximum)
     }
 
+    /// Closes every open bucket of one series and returns their rows.
+    mutating func close(series: SeriesKey) -> [HistoryRow] {
+        HistoryTier.allCases.compactMap { tier in open[tier]?.removeValue(forKey: series)?.row(tier: tier, series: series) }
+    }
+
     public mutating func removeAll() { open.removeAll() }
 }
 
@@ -72,6 +77,11 @@ public actor HistoryStore {
     private var dropped = 0
     private var lastFlush = Date.distantPast
     private var lastRetention = Date.distantPast
+    /// Set when a write fails (full disk, locked file). Until then batches only collect: retrying
+    /// thousands of rows on every sample would burn CPU for as long as the problem lasts.
+    private var retryAfter: Date?
+    static let retryDelay: TimeInterval = 60
+    private(set) var failedWrites = 0
     /// Rows are written every 5 minutes (and before sleep and quit). Each flush touches about
     /// one database page per series, so writing every minute cost ~200 KB of SSD writes per minute.
     public var flushInterval: TimeInterval = 300
@@ -93,6 +103,7 @@ public actor HistoryStore {
                 append(value, series: key, at: time)
             }
         }
+        if let retryAfter, time < retryAfter, retryAfter.timeIntervalSince(time) <= Self.retryDelay { return }
         if time.timeIntervalSince(lastFlush) >= flushInterval || pending.count >= 4_000 {
             await flush(now: time)
         }
@@ -102,7 +113,7 @@ public actor HistoryStore {
     public func append(_ value: Double, series: SeriesKey, at time: Date) {
         guard value.isFinite else { return }
         if live[series] == nil {
-            guard live.count < Self.maxSeries else { return }
+            guard live.count < Self.maxSeries || retireEndedSeries(before: time) else { return }
             live[series] = RingBuffer(capacity: Self.liveCapacity)
         }
         live[series]!.append(ChartPoint(time: time.timeIntervalSince1970, value: value))
@@ -114,6 +125,16 @@ public actor HistoryStore {
             pending.removeFirst(overflow)
             dropped += overflow
         }
+    }
+
+    /// Makes room for a new series by dropping the one that ended longest ago (an ejected disk
+    /// image, a removed sensor). Its rows stay in the database. False if every series is current.
+    private func retireEndedSeries(before now: Date) -> Bool {
+        let ended = live.compactMapValues { $0.last?.time }.min { $0.value < $1.value }
+        guard let ended, now.timeIntervalSince1970 - ended.value > HistoryRange.tenMinutes.duration else { return false }
+        live[ended.key] = nil
+        pending.append(contentsOf: aggregator.close(series: ended.key))
+        return true
     }
 
     public func flush(now: Date, includeOpenBuckets: Bool = false) async {
@@ -128,8 +149,11 @@ public actor HistoryStore {
         if !rows.isEmpty {
             do {
                 try await database.insert(rows)
+                retryAfter = nil
             } catch {
                 DeckLog.persistence.error("History flush failed: \(String(describing: error), privacy: .public)")
+                failedWrites += 1
+                retryAfter = now.addingTimeInterval(Self.retryDelay)
                 // Keep the batch for the next attempt, oldest first, within the usual bound.
                 pending.insert(contentsOf: batch, at: 0)
                 if pending.count > Self.maxPendingRows {

@@ -1,5 +1,12 @@
 # StatDeck changelog
 
+## 1.3.2 — 2026-12-24
+
+- One slow system check no longer holds up all the other readings.
+- A disk that reports an impossible size can no longer crash StatDeck.
+- History frees up space, and recovers after a damaged file or a full disk.
+- Network readings use a little less processor time.
+
 ## 1.3.1 — 2026-11-25
 
 - Smoother, more natural animations across the app, including gauges, charts and the calendar.

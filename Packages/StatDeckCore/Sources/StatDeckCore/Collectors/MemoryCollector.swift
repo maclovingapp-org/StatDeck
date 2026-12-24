@@ -12,7 +12,7 @@ public actor MemoryCollector: MetricCollector {
     public init() {
         physical = Sysctl.uint64("hw.memsize") ?? ProcessInfo.processInfo.physicalMemory
         var size: vm_size_t = 0
-        host_page_size(mach_host_self(), &size)
+        host_page_size(HostPort.shared, &size)
         pageSize = UInt64(size == 0 ? 16_384 : size)
     }
 
@@ -55,7 +55,7 @@ public actor MemoryCollector: MetricCollector {
         var count = mach_msg_type_number_t(MemoryLayout<vm_statistics64_data_t>.size / MemoryLayout<integer_t>.size)
         let result = withUnsafeMutablePointer(to: &stats) {
             $0.withMemoryRebound(to: integer_t.self, capacity: Int(count)) {
-                host_statistics64(mach_host_self(), HOST_VM_INFO64, $0, &count)
+                host_statistics64(HostPort.shared, HOST_VM_INFO64, $0, &count)
             }
         }
         guard result == KERN_SUCCESS else { return nil }

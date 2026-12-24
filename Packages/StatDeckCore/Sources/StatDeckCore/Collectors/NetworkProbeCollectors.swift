@@ -9,6 +9,8 @@ import CStatDeckNative
 /// unless the app has Location Services authorization; that is reported as restricted.
 public actor WiFiCollector: MetricCollector {
     public nonisolated let domain: MetricDomain = .wifi
+    /// CoreWLAN asks the Wi-Fi daemon and waits for it (tens of milliseconds, longer while it is busy).
+    public nonisolated var isSlow: Bool { true }
     private let client = CWWiFiClient.shared()
     private let locationAuthorized: @Sendable () -> Bool
 

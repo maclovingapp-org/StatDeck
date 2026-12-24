@@ -56,7 +56,7 @@ public actor CPUCollector: MetricCollector {
         var count: natural_t = 0
         var info: processor_info_array_t?
         var infoCount: mach_msg_type_number_t = 0
-        let result = host_processor_info(mach_host_self(), PROCESSOR_CPU_LOAD_INFO, &count, &info, &infoCount)
+        let result = host_processor_info(HostPort.shared, PROCESSOR_CPU_LOAD_INFO, &count, &info, &infoCount)
         guard result == KERN_SUCCESS, let info else { return nil }
         defer {
             vm_deallocate(mach_task_self_, vm_address_t(UInt(bitPattern: info)), vm_size_t(Int(infoCount) * MemoryLayout<integer_t>.stride))

@@ -125,7 +125,7 @@ final class AppModel {
 
         let database: HistoryDatabase?
         do {
-            database = try HistoryDatabase(url: paths.historyDatabase)
+            database = try HistoryDatabase.openReplacingDamaged(url: paths.historyDatabase)
         } catch {
             DeckLog.persistence.error("History database unavailable: \(String(describing: error), privacy: .public)")
             database = nil

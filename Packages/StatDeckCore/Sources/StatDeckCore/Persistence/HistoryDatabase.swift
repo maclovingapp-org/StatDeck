@@ -67,11 +67,30 @@ public actor HistoryDatabase {
             try? mutable.setResourceValues(values)   // high-frequency history does not belong in Time Machine
         }
         db = try SQLiteDatabase(url: url)
+        // Must come before the switch to WAL, which writes the first page: after that a new
+        // file ignores it. Files made by StatDeck 1.3.1 and earlier convert in `returnFreePages`.
+        try db.execute("PRAGMA auto_vacuum = INCREMENTAL")
         try db.execute("PRAGMA journal_mode = WAL")
         try db.execute("PRAGMA synchronous = NORMAL")
         try db.execute("PRAGMA foreign_keys = ON")
-        try db.execute("PRAGMA auto_vacuum = INCREMENTAL")
         try Self.migrate(db, to: HistorySchema.migrations)
+    }
+
+    /// Opens the history file. A damaged one is set aside as `history-damaged.sqlite` and a new
+    /// file started: otherwise history would stay off for good, with nothing said.
+    public static func openReplacingDamaged(url: URL) throws -> HistoryDatabase {
+        do {
+            return try HistoryDatabase(url: url)
+        } catch let error as SQLiteError where [SQLITE_CORRUPT, SQLITE_NOTADB].contains(error.code & 0xff) {
+            DeckLog.persistence.error("History file is damaged; starting a new one: \(error.description, privacy: .public)")
+            let fm = FileManager.default
+            let aside = url.deletingPathExtension().path + "-damaged." + url.pathExtension
+            for suffix in ["", "-wal", "-shm"] {
+                try? fm.removeItem(atPath: aside + suffix)
+                if fm.fileExists(atPath: url.path + suffix) { try fm.moveItem(atPath: url.path + suffix, toPath: aside + suffix) }
+            }
+            return try HistoryDatabase(url: url)
+        }
     }
 
     /// Exposed for migration tests.
@@ -150,7 +169,17 @@ public actor HistoryDatabase {
     func reclaimSpaceIfWorthwhile() throws {
         guard let pages = try db.scalarInt("PRAGMA page_count", []), let free = try db.scalarInt("PRAGMA freelist_count", []),
               pages > 0, free * 10 > pages else { return }
-        try db.execute("PRAGMA incremental_vacuum")
+        try returnFreePages()
+    }
+
+    private func returnFreePages() throws {
+        if try db.scalarInt("PRAGMA auto_vacuum", []) == 0 {
+            // Older files have no page map for incremental vacuuming; one full vacuum adds it.
+            try db.execute("PRAGMA auto_vacuum = INCREMENTAL")
+            try db.execute("VACUUM")
+        } else {
+            try db.execute("PRAGMA incremental_vacuum")
+        }
     }
 
     public func clearHistory() throws {
@@ -159,7 +188,7 @@ public actor HistoryDatabase {
             try db.run("DELETE FROM series")
         }
         seriesIDs.removeAll()
-        try? db.execute("PRAGMA incremental_vacuum")
+        try? returnFreePages()
         try? db.execute("PRAGMA wal_checkpoint(TRUNCATE)")
     }
 

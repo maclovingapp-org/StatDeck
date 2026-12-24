@@ -9,6 +9,9 @@ import Darwin
 /// CPU time and resident memory come from `/bin/ps` (see `SystemProcessTable`).
 public actor ProcessCollector: MetricCollector {
     public nonisolated let domain: MetricDomain = .processes
+    /// `ps` and `nettop` are other programs: if one is slow to answer, only the process lists
+    /// wait for it, not every other measurement.
+    public nonisolated var isSlow: Bool { true }
 
     private struct Baseline: Sendable {
         var cpuTime: UInt64          // nanoseconds
@@ -17,6 +20,8 @@ public actor ProcessCollector: MetricCollector {
         var energy: UInt64
         var wakeups: UInt64
         var time: Double
+        /// When the process started. A different value means the PID now belongs to another process.
+        var started: UInt64
     }
     private struct Identity: Sendable { var name: String; var path: String? }
 
@@ -48,10 +53,21 @@ public actor ProcessCollector: MetricCollector {
     private var gpuBaselines: [Int32: (nanoseconds: UInt64, time: Double)] = [:]
     private var gpuPaths: [Int32: String] = [:]
 
+    typealias UsageReader = @Sendable (Int32) -> rusage_info_v6?
+    private let readUsage: UsageReader
+
     public init(logicalCores: Int = ProcessInfo.processInfo.activeProcessorCount, listLength: Int = 25,
                 systemReadInterval: Double = 2.5, readSystemTable: @escaping SystemTableReader = { await SystemProcessTable.read() },
                 readNetworkTable: @escaping NetworkTableReader = { await NetworkProcessTable.read() },
                 readGPUTable: @escaping GPUTableReader = { GPUProcessTable.read() }) {
+        self.init(logicalCores: logicalCores, listLength: listLength, systemReadInterval: systemReadInterval,
+                  readSystemTable: readSystemTable, readNetworkTable: readNetworkTable, readGPUTable: readGPUTable,
+                  readUsage: { ProcessCollector.usage(of: $0) })
+    }
+
+    init(logicalCores: Int, listLength: Int, systemReadInterval: Double, readSystemTable: @escaping SystemTableReader,
+         readNetworkTable: @escaping NetworkTableReader, readGPUTable: @escaping GPUTableReader, readUsage: @escaping UsageReader) {
+        self.readUsage = readUsage
         self.readNetworkTable = readNetworkTable
         self.readGPUTable = readGPUTable
         self.logicalCores = max(1, logicalCores)
@@ -109,25 +125,20 @@ public actor ProcessCollector: MetricCollector {
         seen.reserveCapacity(pids.count)
 
         for pid in pids where pid > 0 {
-            var info = rusage_info_v6()
-            let status = withUnsafeMutablePointer(to: &info) { pointer in
-                pointer.withMemoryRebound(to: rusage_info_t?.self, capacity: 1) {
-                    proc_pid_rusage(pid, RUSAGE_INFO_V6, $0)
-                }
-            }
-            guard status == 0 else { inaccessible += 1; inaccessiblePIDs.insert(pid); continue }
+            guard let info = readUsage(pid) else { inaccessible += 1; inaccessiblePIDs.insert(pid); continue }
             seen.insert(pid)
 
             let cpu = toNanoseconds(info.ri_user_time &+ info.ri_system_time)
             let wakeups = info.ri_pkg_idle_wkups &+ info.ri_interrupt_wkups
             let current = Baseline(cpuTime: cpu, diskRead: info.ri_diskio_bytesread, diskWrite: info.ri_diskio_byteswritten,
-                                   energy: info.ri_energy_nj, wakeups: wakeups, time: now)
+                                   energy: info.ri_energy_nj, wakeups: wakeups, time: now, started: info.ri_proc_start_abstime)
             defer { baselines[pid] = current }
 
             guard let previous = baselines[pid] else { continue }
             let elapsed = now - previous.time
-            guard let cpuDelta = CounterMath.delta(previous: previous.cpuTime, current: cpu) else {
-                identities[pid] = nil   // counters went backwards: PID reused, refresh identity
+            guard previous.started == current.started,
+                  let cpuDelta = CounterMath.delta(previous: previous.cpuTime, current: cpu) else {
+                identities[pid] = nil   // PID reused by another process: refresh identity
                 continue
             }
             // A stale baseline (the list was hidden for a while) gives no rate this time, but
@@ -306,6 +317,14 @@ public actor ProcessCollector: MetricCollector {
         systemBaselines = baselines
         systemSamples = samples
         systemCovered = covered
+    }
+
+    static func usage(of pid: Int32) -> rusage_info_v6? {
+        var info = rusage_info_v6()
+        let status = withUnsafeMutablePointer(to: &info) { pointer in
+            pointer.withMemoryRebound(to: rusage_info_t?.self, capacity: 1) { proc_pid_rusage(pid, RUSAGE_INFO_V6, $0) }
+        }
+        return status == 0 ? info : nil
     }
 
     private func toNanoseconds(_ machTime: UInt64) -> UInt64 {
